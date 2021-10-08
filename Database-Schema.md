@@ -8,7 +8,7 @@
 | email           | string    | not null, unique      |
 | hashed_password | string    | not null              |
 
-Potentially could add a profile pic
+* Potentially could add a profile pic
 
 ## Images
 | column name | data type | details               |
