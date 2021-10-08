@@ -20,6 +20,7 @@
 | album_id    | integer   | foreign key           |
 * `user_id` references `users` table
 * `album_id ` references `albums` table
+* Potentially could add a description
 
 ## Comments
 | column name | data type | details               |
