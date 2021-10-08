@@ -17,7 +17,7 @@ Potentially could add a profile pic
 | title       | string    | not null              |
 | image_url   | string    | not null              |
 | user_id     | integer   | not null, foreign key |
-| album_id    | integer   | not null, foreign key |
+| album_id    | integer   | foreign key           |
 * `user_id` references `users` table
 * `album_id ` references `albums` table
 
