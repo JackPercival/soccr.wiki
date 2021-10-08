@@ -5,7 +5,7 @@ Soccr, a [Flickr](https://www.flickr.com/) clone, is a website that allows users
 ## [Feature List](https://github.com/JackPercival/soccr/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## Database Schema
+## [Database Schema](https://github.com/JackPercival/soccr/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 
