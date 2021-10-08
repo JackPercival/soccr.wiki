@@ -15,9 +15,11 @@ Potentially could add a profile pic
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
-| logo_url    | string    | not null              |
+| image_url   | string    | not null              |
 | user_id     | integer   | not null, foreign key |
+| album_id    | integer   | not null, foreign key |
 * `user_id` references `users` table
+* `album_id ` references `albums` table
 
 ## Comments
 | column name | data type | details               |
