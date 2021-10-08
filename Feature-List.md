@@ -1,19 +1,19 @@
 ## New account creation, login, and guest/demo login
 * Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
+* Users can use a demo login user to access the site.
 * Users can't use certain features without logging in (like create an album or write review).
 
 ## Photos
-* All users can browse photos on the home page.
-* All users can view details about a specific photo.
+* All users can view photos
+* Logged in users can create, edit, and delete photos
 
 ## Comments
 * All users can view comments on a photo
 * Logged in users can create, edit, and delete comments
 
 ## Albums
-* All users can view albums (is that true?)
-* Logged in users can create, edit, and delete albums (do they only add their own photos to an album? Or can they add any photo to an album) 
+* All users can view albums
+* Logged in users can create, edit, and delete albums. They can add their own photos to an album.  
 
 ## Hosting on Heroku
 
