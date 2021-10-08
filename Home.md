@@ -1,6 +1,6 @@
 Welcome to the Soccr wiki!
 
-Soccr, a [Flickr](https://www.flickr.com/) clone, is a website that allows users to search pictures, create albums of pictures, and add comments to pictures.
+Soccr, a [Flickr](https://www.flickr.com/) clone, is a website that allows users to search pictures about Soccer, create albums of pictures, and add comments to pictures.
 
 ## [Feature List](https://github.com/JackPercival/soccr/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
