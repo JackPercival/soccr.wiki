@@ -2,7 +2,7 @@ Welcome to the Soccr wiki!
 
 Soccr, a [Flickr](https://www.flickr.com/) clone, is a website that allows users to search pictures, create albums of pictures, and add comments to pictures.
 
-## Feature List
+## [Feature List](https://github.com/JackPercival/soccr/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
 
 ## Database Schema
