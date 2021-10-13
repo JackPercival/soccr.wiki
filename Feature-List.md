@@ -29,7 +29,6 @@
 ## Potential Bonus Features
 * Search for photos or albums across multiple models
 * Tags
-* Users can add new Photos
 * Favorites
 * Follows
 * AWS Upload
