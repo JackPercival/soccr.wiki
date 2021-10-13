@@ -6,16 +6,16 @@
 | id              | integer   | not null, primary key |
 | username        | string    | not null, unique      |
 | email           | string    | not null, unique      |
+| profile_pic     | string    | nullable              |
 | hashed_password | string    | not null              |
 
-* Potentially could add a profile pic
 
 ## Images
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
-| keywords    | text      | not null              |
+| description | text      | not null              |
 | image_url   | string    | not null              |
 | user_id     | integer   | not null, foreign key |
 
