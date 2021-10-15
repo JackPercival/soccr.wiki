@@ -38,7 +38,7 @@
 | title       | string    | not null              |
 * `user_id` references `users` table
 
-## Album__Images
+## AlbumContent
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
