@@ -1,5 +1,3 @@
-![Database Schema](https://github.com/jdrichardsappacad/mod-5-extra-resources/blob/main/assets/dbschemas/flickr.jpg?raw=true)
-
 ## Users
 | **column name**     | **data type** | **details**               |
 |-----------------|-----------|-----------------------|
@@ -7,6 +5,7 @@
 | username        | string    | not null, unique      |
 | email           | string    | not null, unique      |
 | profile_pic     | string    | nullable              |
+| banner_pix      | string    | nullable              |
 | hashed_password | string    | not null              |
 
 
