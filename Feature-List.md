@@ -13,7 +13,7 @@
 
 ## Albums
 * All users can view albums
-* Logged in users can create, edit, and delete albums. They can add their own photos to an album.  
+* Logged in users can create, edit, and delete albums. They can add their photos to an album.  
 
 ## Hosting on Heroku
 
